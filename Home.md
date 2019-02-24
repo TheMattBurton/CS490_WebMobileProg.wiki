@@ -70,6 +70,8 @@ Develop a basic calculator application using Angular elements which are discusse
 ## WebLesson5_ICP
 In Class Programming:
 1. Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)
+
+[Click for code. . .](https://github.com/TheMattBurton/CS490_WebMobileProg/tree/master/WebLesson5_ICP/LocalRestaurants)
 ![Nearby Restaurants](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/WebLesson5_ICP/NearbyRestaurantsApp.PNG)
 2. Create an application in Angular to translate text (Hint: Use Yandex Translate API)
 ![Translate App](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/WebLesson5_ICP/TranslateApp.PNG)
