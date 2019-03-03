@@ -65,7 +65,7 @@ In Class Programming:
 Develop a basic to-do list application using Angular elements which are discussed and used in Use Case
 
 [Click for code. . .](https://github.com/TheMattBurton/CS490_WebMobileProg/tree/master/WebLesson4_ICP/ToDoAngularICP)
-
+![WebICP4 Angular ToDo List](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/WebLesson4_ICP/WebICP4_ToDoList.PNG)
 
 2.	Calculator:
 Develop a basic calculator application using Angular elements which are discussed and used in Use Case
