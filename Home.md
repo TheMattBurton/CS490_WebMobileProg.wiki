@@ -63,11 +63,13 @@ Create an app to retrieve details of a GitHub user like the name, ID, profile pi
 In Class Programming:
 1.	To-do application:
 Develop a basic to-do list application using Angular elements which are discussed and used in Use Case
-![WebICP4 Angular Calculator](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/WebLesson4_ICP/WebICP4_Calculator.PNG)
+
 
 2.	Calculator:
 Develop a basic calculator application using Angular elements which are discussed and used in Use Case
 
+[Click for code. . .](https://github.com/TheMattBurton/CS490_WebMobileProg/tree/master/WebLesson4_ICP/CalculatorAngularICP)
+![WebICP4 Angular Calculator](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/WebLesson4_ICP/WebICP4_Calculator.PNG)
 
 ## WebLesson5_ICP
 In Class Programming:
