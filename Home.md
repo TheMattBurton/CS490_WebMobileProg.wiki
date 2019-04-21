@@ -1,5 +1,16 @@
 # CS490_Web & Mobile Programming
-## CS490_WebLesson1
+1. [CS490_WebLesson1](#web-lesson-1)
+2. [CS490_WebLesson2_RPS](#web-lesson-2-rps)
+3. [CS490_WebLesson2_RWD](#web-lesson-2-rwd)
+4. [CS5590Lab1](#lab1)
+5. [WebLesson3_ICP](#web-lesson-3)
+6. [WebLesson4_ICP](#web-lesson-4)
+7. [WebLesson5_ICP](#web-lesson-5)
+8. [MobileLesson4_ICP](#mobile-lesson-4)
+
+
+<a name="web-lesson-1"><h2>CS490_WebLesson1 </h2></a>
+
 In Class Programming:
 HTML Task
 1.	Show that you have WebStorm installed on your machine
@@ -18,12 +29,12 @@ CSS Task
 
  
 
-## CS490_WebLesson2_RPS
+<a name="web-lesson-2-rps"><h2>CS490_WebLesson2_RPS</h2></a> 
 In Class Programming:
 1. Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors)
 Build the game of rock paper scissors using JavaScript. 
 
-## CS490_WebLesson2_RWD_Task
+<a name="web-lesson-2-rwd"><h2>CS490_WebLesson2_RWD_Task</h2></a>
 In Class Programming:
 2. RWD Task 
 i.	Create a page which looks similar to the below mockup.
@@ -35,7 +46,7 @@ vi.	Find the closest possible font to the one in the mockup and replace the exis
 vii.	Two colored squares and their respective hexadecimal numbers are given on the left side serve as only a reference for the colors used for the text content in the mockup.
 viii.	They are not a part of the final page that we build. Make the Page as close as possible to the mockup. You can use your own images though.
 
-## CS5590Lab1
+<a name="lab1"><h2>CS5590Lab1</h2></a>
 Lab Assignment:
 Multi-Page Responsive Website: Massive open online course (MOOC) web application
 1.	Create a MOOC web application which will render below details in different web pages
@@ -48,7 +59,7 @@ Multi-Page Responsive Website: Massive open online course (MOOC) web application
 3.	Use appropriate CSS for styling. Make the pages and images responsive. (Check its responsiveness for different screen sizes.)
 
 
-## WebLesson3_ICP
+<a name="web-lesson-3"><h2>WebLesson3_ICP</h2></a>
 In Class Programming:
 1.	PickMyFavoriteColor:
 Build a simple app to select a color by typing it in the text box or picking it from a given set of colors using JavaScript and jQuery.
@@ -59,7 +70,7 @@ Follow the instructions given in the starter code
 Create an app to retrieve details of a GitHub user like the name, ID, profile picture and link to the user's account.
 
 
-## WebLesson4_ICP
+<a name="web-lesson-4"><h2>WebLesson4_ICP</h2></a>
 In Class Programming:
 1.	To-do application:
 Develop a basic to-do list application using Angular elements which are discussed and used in Use Case
@@ -73,7 +84,7 @@ Develop a basic calculator application using Angular elements which are discusse
 [Click for code. . .](https://github.com/TheMattBurton/CS490_WebMobileProg/tree/master/WebLesson4_ICP/CalculatorAngularICP)
 ![WebICP4 Angular Calculator](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/WebLesson4_ICP/WebICP4_Calculator.PNG)
 
-## WebLesson5_ICP
+<a name="web-lesson-5"><h2>WebLesson5_ICP</h2></a>
 In Class Programming:
 1. Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)
 
@@ -84,3 +95,17 @@ In Class Programming:
 
 [Click for code. . .](https://github.com/TheMattBurton/CS490_WebMobileProg/tree/master/WebLesson5_ICP/TranslatorApp)
 ![Translate App](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/WebLesson5_ICP/TranslateApp.PNG)
+
+<a name="mobile-lesson-4"><h2>MobileLesson4_ICP</h2></a>
+1.	Google Maps: 
+   a.	Modify the LocationActivity class to display user's current location with a marker on the map
+   b.	Hint: Use Location service and Geocoder classes to complete the task
+   c.	Reference: https://developers.google.com/maps/documentation/android-api/current-place-tutorial
+![map](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/Mobile_Lesson4/mobile4-map.jpg)
+
+2.	Camera: Modify the CameraActivity class to capture the image
+![pic](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/Mobile_Lesson4/mobile4-pic.jpg)
+3.	Audio (microphone): Modify the AudioRecordingActivity class to record and reply the audio
+![audio](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/Mobile_Lesson4/mobile4-audio.jpg)
+4.	Storage: Modify the StorageActivity class to store and display the stored text
+![storage](https://raw.githubusercontent.com/TheMattBurton/CS490_WebMobileProg/master/Mobile_Lesson4/mobile4-storage.jpg)
